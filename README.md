@@ -70,12 +70,15 @@ From the repository root, with the environment activated:
 python -m src.baseline_tfidf_logreg --score-test   # logistic regression, results in results/baseline/
 python -m src.llm_classify                         # both LLMs, results in results/llm/
 python -m src.compare_generated_results            # all seven side by side, results in results/
+python -m src.extra_analysis                       # extra statistics for the report, results in results/analysis/
 ```
 
 The dataset downloads automatically on the first run. The first two commands each write one file of
 predictions per model (one row per test article) and a `test_results.csv` with the scores. The LLM run
-makes 3,000 API calls; if it stops, run it again and it continues where it left off. The last command reads
-those outputs, so run it after the other two.
+makes 3,000 API calls; if it stops, run it again and it continues where it left off. The third command reads
+those outputs, so run it after the other two. The last one makes no API calls: it reads the saved
+predictions and computes the extra statistics used in the report (paired bootstrap intervals,
+Holm-adjusted p-values, error groups), and prints the text of the test articles discussed there.
 
 ## Data
 
@@ -94,7 +97,7 @@ How the subset was built: [docs/data_preparation.md](docs/data_preparation.md).
 ```
 data/splits/     Row IDs of the training, validation, and test articles
 data/prompts/    LLM prompts with 0, 12, and 48 examples
-src/             Code: data loading, baseline, LLM runs, comparison, shared metrics
-results/         Comparison of all seven; baseline/ and llm/ hold each run's outputs
+src/             Code: data loading, baseline, LLM runs, comparison, extra analysis, shared metrics
+results/         Comparison of all seven; baseline/ and llm/ hold each run's outputs, analysis/ the report's extra statistics
 docs/            How the data subset was built
 ```

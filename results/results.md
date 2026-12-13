@@ -122,3 +122,21 @@ smallest here is 0.017, so after the correction none of the differences is estab
 - `test_accuracy_spread.csv`: for each LLM, accuracy_min and accuracy_max across 0, 12, and 48 examples,
   and spread_points, their difference in percentage points.
 - `confusion_matrix_test_<model>_<examples>_shot.png`: as for the baseline.
+
+### `analysis/`
+
+Written by `python -m src.extra_analysis` from the prediction files above. No API calls.
+
+- `test_vs_baseline_holm_bootstrap.csv`: one row per LLM configuration. points_above_baseline,
+  only_llm_correct, only_baseline_correct, and p_value as in `test_vs_baseline.csv`; p_holm, the p-value
+  after the Holm correction for six comparisons; boot_ci_low and boot_ci_high, a 95% interval for
+  points_above_baseline from 10,000 paired bootstrap resamples of the 500 test articles (seed 0).
+- `test_shots_paired.csv`: each LLM against itself with more examples (0 to 12, 12 to 48, 0 to 48).
+  articles_fixed: wrong before, right after; articles_broken: the reverse; p_value: McNemar's exact test.
+- `test_error_breakdown.csv`: one row per configuration. errors, errors_true_<topic> (errors on articles
+  of that topic), business_to_scitech and scitech_to_business (Business articles predicted as Sci/Tech
+  and the reverse), and business_scitech_share (their share of all errors).
+- `test_error_groups.csv`: the test articles in three groups: all seven configurations wrong; baseline
+  right and all six LLM configurations wrong; baseline wrong and all six right. One column per
+  configuration with its prediction, plus the true label and the baseline's confidence. Article text is
+  not saved; the script prints the text of the articles quoted in the report.

@@ -1,0 +1,72 @@
+id,true_label,TF-IDF + LR,gpt-4o-mini 0,gpt-4o-mini 12,gpt-4o-mini 48,llama-3.3-70b 0,llama-3.3-70b 12,llama-3.3-70b 48,baseline_confidence,group
+3354,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.744,all seven wrong
+2028,World,Sports,Sports,Sports,Sports,Sports,Sports,Sports,0.968,all seven wrong
+4540,Sports,World,World,World,World,World,World,World,0.719,all seven wrong
+554,Sci/Tech,Business,Business,Business,Business,Business,Business,Business,0.697,all seven wrong
+2574,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.892,all seven wrong
+654,Sci/Tech,Sports,Sports,Sports,Sports,Sports,Sports,Sports,0.619,all seven wrong
+6914,World,Business,Business,Business,Business,Business,Business,Business,0.591,all seven wrong
+1447,Sci/Tech,World,World,World,World,World,World,World,0.571,all seven wrong
+5685,World,Sci/Tech,Business,Business,Business,Business,Business,Business,0.404,all seven wrong
+6782,Sci/Tech,Business,Business,Business,Business,Business,Business,Business,0.509,all seven wrong
+3671,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.943,all seven wrong
+2095,Sci/Tech,Business,Business,Business,Business,Business,Business,Business,0.922,all seven wrong
+3063,World,Sports,Sports,Sports,Sports,Sports,Sports,Sports,0.986,all seven wrong
+2633,Sci/Tech,World,Business,Business,Business,Business,World,World,0.494,all seven wrong
+1497,Sci/Tech,Business,Business,Business,Business,Business,World,World,0.574,all seven wrong
+3306,World,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.532,all seven wrong
+3643,Sci/Tech,World,World,World,World,World,World,World,0.645,all seven wrong
+5479,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.773,all seven wrong
+7426,Sci/Tech,World,World,World,World,World,World,World,0.414,all seven wrong
+196,World,Business,Business,Business,Business,Business,Business,Business,0.996,all seven wrong
+6973,World,World,Business,Business,Sci/Tech,Business,Sci/Tech,Sci/Tech,0.45,"baseline right, all LLMs wrong"
+1631,Business,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.44,"baseline right, all LLMs wrong"
+716,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.989,"baseline right, all LLMs wrong"
+2827,Business,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.58,"baseline right, all LLMs wrong"
+1603,Business,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.695,"baseline right, all LLMs wrong"
+3762,World,World,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.617,"baseline right, all LLMs wrong"
+2386,World,World,Business,Business,Business,Business,Business,Business,0.827,"baseline right, all LLMs wrong"
+4721,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.649,"baseline right, all LLMs wrong"
+111,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.622,"baseline right, all LLMs wrong"
+6347,Business,Business,World,World,World,World,World,World,0.696,"baseline right, all LLMs wrong"
+1501,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.619,"baseline right, all LLMs wrong"
+833,World,World,Sports,Sports,Sports,Sports,Sports,Sports,0.455,"baseline right, all LLMs wrong"
+3488,Business,Business,World,World,World,World,World,World,0.551,"baseline right, all LLMs wrong"
+6864,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.959,"baseline right, all LLMs wrong"
+344,Sports,Sports,World,World,World,World,World,World,0.317,"baseline right, all LLMs wrong"
+560,Sci/Tech,Sci/Tech,Business,Business,Business,Business,Business,Business,0.879,"baseline right, all LLMs wrong"
+1607,Business,World,Business,Business,Business,Business,Business,Business,0.414,"baseline wrong, all LLMs right"
+7589,Sports,World,Sports,Sports,Sports,Sports,Sports,Sports,0.333,"baseline wrong, all LLMs right"
+4153,Sci/Tech,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.622,"baseline wrong, all LLMs right"
+5687,Sci/Tech,Sports,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.383,"baseline wrong, all LLMs right"
+13,Sci/Tech,World,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.438,"baseline wrong, all LLMs right"
+5202,Sports,Business,Sports,Sports,Sports,Sports,Sports,Sports,0.35,"baseline wrong, all LLMs right"
+4326,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.906,"baseline wrong, all LLMs right"
+7210,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.474,"baseline wrong, all LLMs right"
+2388,Sports,World,Sports,Sports,Sports,Sports,Sports,Sports,0.382,"baseline wrong, all LLMs right"
+67,World,Sports,World,World,World,World,World,World,0.73,"baseline wrong, all LLMs right"
+4687,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.38,"baseline wrong, all LLMs right"
+2935,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.659,"baseline wrong, all LLMs right"
+7599,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.947,"baseline wrong, all LLMs right"
+5968,Sci/Tech,World,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.563,"baseline wrong, all LLMs right"
+1623,World,Sports,World,World,World,World,World,World,0.566,"baseline wrong, all LLMs right"
+2036,Sports,Sci/Tech,Sports,Sports,Sports,Sports,Sports,Sports,0.6,"baseline wrong, all LLMs right"
+6454,Business,Sports,Business,Business,Business,Business,Business,Business,0.47,"baseline wrong, all LLMs right"
+7268,Sci/Tech,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.702,"baseline wrong, all LLMs right"
+1017,World,Sci/Tech,World,World,World,World,World,World,0.596,"baseline wrong, all LLMs right"
+6138,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.366,"baseline wrong, all LLMs right"
+4114,Sci/Tech,World,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.574,"baseline wrong, all LLMs right"
+571,Business,World,Business,Business,Business,Business,Business,Business,0.511,"baseline wrong, all LLMs right"
+700,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.468,"baseline wrong, all LLMs right"
+2235,Sports,World,Sports,Sports,Sports,Sports,Sports,Sports,0.38,"baseline wrong, all LLMs right"
+4718,World,Sports,World,World,World,World,World,World,0.551,"baseline wrong, all LLMs right"
+7304,Sci/Tech,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.627,"baseline wrong, all LLMs right"
+4620,World,Sports,World,World,World,World,World,World,0.522,"baseline wrong, all LLMs right"
+933,Sci/Tech,Business,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.57,"baseline wrong, all LLMs right"
+2902,Sci/Tech,Sports,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,Sci/Tech,0.513,"baseline wrong, all LLMs right"
+4931,Business,Sports,Business,Business,Business,Business,Business,Business,0.459,"baseline wrong, all LLMs right"
+1723,World,Sci/Tech,World,World,World,World,World,World,0.432,"baseline wrong, all LLMs right"
+3857,Business,Sci/Tech,Business,Business,Business,Business,Business,Business,0.314,"baseline wrong, all LLMs right"
+1487,Sports,Business,Sports,Sports,Sports,Sports,Sports,Sports,0.519,"baseline wrong, all LLMs right"
+5536,Sports,Sci/Tech,Sports,Sports,Sports,Sports,Sports,Sports,0.422,"baseline wrong, all LLMs right"
+410,Business,World,Business,Business,Business,Business,Business,Business,0.53,"baseline wrong, all LLMs right"
