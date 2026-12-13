@@ -1,0 +1,8 @@
+configuration,errors,errors_true_World,errors_true_Sports,errors_true_Business,errors_true_Sci/Tech,business_to_scitech,scitech_to_business,business_scitech_share
+TF-IDF + LR,68,14,10,21,23,14,10,0.35294117647058826
+gpt-4o-mini 0,78,16,3,11,48,8,39,0.6025641025641025
+gpt-4o-mini 12,57,13,4,16,24,10,17,0.47368421052631576
+gpt-4o-mini 48,48,13,4,14,17,9,13,0.4583333333333333
+llama-3.3-70b 0,53,15,3,10,25,8,20,0.5283018867924528
+llama-3.3-70b 12,53,14,3,13,23,9,16,0.4716981132075472
+llama-3.3-70b 48,50,14,2,15,19,9,13,0.44
